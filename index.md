@@ -16,7 +16,7 @@ Browse sample documents and technical references presenting my approach to techn
 - [**Help Files**](https://hiredale.github.io/daleydose/help-files)  
 &#x20; View a centralized knowledge base of reference guides, window definitions, and step-by-step tutorials.
 
-- [**Quick Reference Guide**](https://hiredale.github.io/daleydose/prescription-create-new)  
+- [**User Guide**](https://hiredale.github.io/daleydose/prescription-create-new)  
 &#x20; View step-by-step instructions for completing tasks within the application.
 
 - [**Release Notes**](https://hiredale.github.io/daleydose/release-note-internal-1.5)  
