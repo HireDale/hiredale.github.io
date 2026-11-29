@@ -30,6 +30,11 @@ Browse sample documents and technical references presenting my approach to techn
 - [**Update History**](https://hiredale.github.io/daleydose/release-note-version-history)  
 &#x20; View a chronological archive of previous software releases.
 
+## **ABOUT MY WORK**
+---
+
+_Coming Soon!_
+
 ## **ABOUT ME**
 ---
 A more detailed look at my previous work experience and what I can bring to the team.
