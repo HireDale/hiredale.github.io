@@ -8,8 +8,10 @@ theme: default
 ---
 Browse sample documents and technical references presenting my approach to technical writing, content organization, and end-user support.
 
+<!--
 - [**Product Overview**](https://hiredale.github.io/daleydose/)  
 &#x20; View an introduction to an application's purpose, core features, navigation, and available resources.
+-->
 
 - [**Help Files**](https://hiredale.github.io/daleydose/help-files)  
 &#x20; View a centralized knowledge base of reference guides, window definitions, and step-by-step tutorials.
