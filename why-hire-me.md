@@ -38,3 +38,5 @@ For more than a decade, I have created technical documentation and visual conten
 Remote work has strengthened my skills in time management and workload prioritization. At the start of each project or task cycle, I identify the highest‑priority work items and allocate sufficient time for research and writing on major deliverables, while ensuring that smaller updates receive thorough documentation.
 
 It has also reinforced my ability to work independently without constant oversight, while maintaining the collaborative practices necessary to keep documentation accurate, consistent, and current.
+
+<div style="height: 60px;"></div>
