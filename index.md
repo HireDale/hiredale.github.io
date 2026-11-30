@@ -32,8 +32,9 @@ Browse sample documents and technical references presenting my approach to techn
 
 ## **ABOUT MY WORK**
 ---
+Explore sample projects, each built around its own ecosystem, documentation, and purpose.
 
-_Coming Soon!_
+[![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.github.io/daleydose)
 
 ## **ABOUT ME**
 ---
