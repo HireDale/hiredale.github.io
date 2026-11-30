@@ -13,13 +13,13 @@ Browse sample documents and technical references presenting my approach to techn
 &#x20; View an introduction to an application's purpose, core features, navigation, and available resources.
 -->
 
-- [**Help Files**](https://hiredale.github.io/daleydose/help-files)  
+- [**Help Files**](https://hiredale.com/daleydose/help-files)  
 &#x20; View a centralized knowledge base of reference guides, window definitions, and step-by-step tutorials.
 
-- [**User Guide**](https://hiredale.github.io/daleydose/prescription-create-new)  
+- [**User Guide**](https://hiredale.com/daleydose/prescription-create-new)  
 &#x20; View step-by-step instructions for completing tasks within the application.
 
-- [**Release Notes**](https://hiredale.github.io/daleydose/release-note-internal-1.5)  
+- [**Release Notes**](https://hiredale.com/daleydose/release-note-internal-1.5)  
 &#x20; View release notes intended for internal stakeholders, development teams, and company management.
 
 <!--
@@ -27,14 +27,14 @@ Browse sample documents and technical references presenting my approach to techn
 &#x20; View updates intended for end-users.
 -->
 
-- [**Update History**](https://hiredale.github.io/daleydose/release-note-version-history)  
+- [**Update History**](https://hiredale.com/daleydose/release-note-version-history)  
 &#x20; View a chronological archive of previous software releases.
 
 ## **ABOUT MY WORK**
 ---
 Explore sample projects, each built around its own ecosystem, documentation, and purpose.
 
-[![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.github.io/daleydose)
+[![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
 
 ![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)
 
