@@ -36,7 +36,7 @@ Explore sample projects, each built around its own ecosystem, documentation, and
 
 [![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.github.io/daleydose)
 
-[![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)]
+![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)
 
 ## **ABOUT ME**
 ---
