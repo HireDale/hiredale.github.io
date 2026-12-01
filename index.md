@@ -36,7 +36,7 @@ Explore sample projects, each built around its own ecosystem, documentation, and
 
 [![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
 
-![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png](https://hiredale.com/dalefix)
+[![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
 
 ![Daley Chores Banner](/assets/images/hiredale-daleychores-banner.png)
 
