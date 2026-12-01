@@ -16,8 +16,11 @@ Browse sample documents and technical references presenting my approach to techn
 - [**Help Files**](https://hiredale.com/daleydose/help-files)  
 &#x20; View a centralized knowledge base of reference guides, window definitions, and step-by-step tutorials.
 
-- [**User Guide**](https://hiredale.com/daleydose/prescription-create-new)  
-&#x20; View step-by-step instructions for completing tasks within the application.
+- **User Guides**   
+&#x20; View step-by-step instructions for completing tasks.
+
+  - [How to do a specific task within an application](https://hiredale.com/daleydose/prescription-create-new)
+  - [How to resolve a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)
 
 - [**Release Notes**](https://hiredale.com/daleydose/release-note-internal-1.5)  
 &#x20; View release notes intended for internal stakeholders, development teams, and company management.
