@@ -30,16 +30,6 @@ Browse sample documents and technical references presenting my approach to techn
 - [**Update History**](https://hiredale.com/daleydose/release-note-version-history)  
 &#x20; View a chronological archive of previous software releases.
 
-## **ABOUT MY WORK**
----
-Explore sample projects, each built around its own ecosystem, documentation, and purpose.
-
-[![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
-
-[![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
-
-![Daley Chores Banner](/assets/images/hiredale-daleychores-banner.png)
-
 ## **ABOUT ME**
 ---
 A more detailed look at my previous work experience and what I can bring to the team.
@@ -60,4 +50,12 @@ A more detailed look at my previous work experience and what I can bring to the 
 
 <!-- ![HireDale Footer Banner](/assets/images/hiredale-footer-banner.png) -->
 
-<div style="height: 60px;"></div>
+## **ABOUT MY WORK**
+---
+Explore sample projects, each built around its own ecosystem, documentation, and purpose.
+
+[![Daley Dose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
+
+[![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
+
+![Daley Chores Banner](/assets/images/hiredale-daleychores-banner.png)
