@@ -17,7 +17,7 @@ Browse sample documents and technical references presenting my approach to techn
   - [**Example**: Completing a task within an application](https://hiredale.com/daleydose/prescription-create-new)
   - [**Example**: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)  
 
-<br>
+<!-- -->
 
 - [**Release Notes**](https://hiredale.com/daleydose/release-note-internal-1.5)  
   View release notes intended for internal stakeholders, development teams, and company management.
