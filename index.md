@@ -19,8 +19,8 @@ Browse sample documents and technical references presenting my approach to techn
 - **User Guides**  
 &#x20; View examples of task-oriented and troubleshooting guides created for end users.
 
-  - [Example: Completing a task within an application](https://hiredale.com/daleydose/prescription-create-new)
-  - [Example: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)
+  - [**Example**: Completing a task within an application](https://hiredale.com/daleydose/prescription-create-new)
+  - [**Example**: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)  
 
 - [**Release Notes**](https://hiredale.com/daleydose/release-note-internal-1.5)  
 &#x20; View release notes intended for internal stakeholders, development teams, and company management.
