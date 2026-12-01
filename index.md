@@ -8,22 +8,17 @@ theme: default
 ---
 Browse sample documents and technical references presenting my approach to technical writing, content organization, and end-user support.
 
-<!--
-- [**Product Overview**](https://hiredale.github.io/daleydose/)  
-&#x20; View an introduction to an application's purpose, core features, navigation, and available resources.
--->
-
 - [**Help Files**](https://hiredale.com/daleydose/help-files)  
 &#x20; View a centralized knowledge base of reference guides, window definitions, and step-by-step tutorials.
 
 - **User Guides**  
-&#x20; View examples of task-oriented and troubleshooting guides created for end users.
+  View examples of task-oriented and troubleshooting guides created for end users.
 
   - [**Example**: Completing a task within an application](https://hiredale.com/daleydose/prescription-create-new)
   - [**Example**: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)  
 
 - [**Release Notes**](https://hiredale.com/daleydose/release-note-internal-1.5)  
-&#x20; View release notes intended for internal stakeholders, development teams, and company management.
+  View release notes intended for internal stakeholders, development teams, and company management.
 
 <!--
 - [**Customer Release Notes**](https://hiredale.github.io/daleydose/release-note-customer-1.5)  
