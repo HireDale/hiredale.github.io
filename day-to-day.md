@@ -62,3 +62,5 @@ During the course of a standard sprint cycle, my team-centric tasks include:
 7. Attending meetings, presentations, and demos with the dev team using **MS Teams** to discuss changes and progress in the user stories.
 
 8. Collaborating with fellow writers to critique technical documentation drafts to gain a fresh perspective.
+
+[![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
