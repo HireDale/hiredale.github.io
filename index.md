@@ -38,6 +38,8 @@ Explore sample projects, each built around its own ecosystem, documentation, and
 
 ![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)
 
+![Daley Chores Banner](/assets/images/hiredale-daleychores-banner.png)
+
 ## **ABOUT ME**
 ---
 A more detailed look at my previous work experience and what I can bring to the team.
