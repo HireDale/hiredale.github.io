@@ -15,7 +15,8 @@ Browse sample documents and technical references presenting my approach to techn
   View examples of task-oriented and troubleshooting guides created for end users.
 
   - [**A**: Completing a task within an application](https://hiredale.com/daleydose/prescription-create-new)
-  - [**B**: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)  
+  - [**B**: Troubleshooting and resolving a specific issue](https://hiredale.com/daleyfix/fix-directional-dialogue-audio)
+  - [**C**: Installing a program to your device](https://hiredale.com/daleydose/guide-program-installation)
 
 <!-- -->
 
