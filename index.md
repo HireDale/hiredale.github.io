@@ -32,26 +32,6 @@ Browse sample documents and technical references presenting my approach to techn
 - [**Update History**](https://hiredale.com/daleydose/release-note-version-history)  
 &#x20; View a chronological archive of previous software releases.
 
-## **ABOUT ME**
----
-A more detailed look at my previous work experience and what I can bring to the team.
-
-- [**LinkedIn Profile**](https://www.linkedin.com/in/dalealbertgaddi/)  
-  &#x20; Reach out for professional inquiries, career opportunities, or questions about my work.
-  
-- [**Why Hire Dale**](/why-hire-me)  
-  &#x20; Understand my method when creating end‑user documentation.
-  
-<!--
-- [**Work History**](/work-history)  
-  &#x20; Read about my work history and specialization.
--->
-
-- [**Work Responsibilities**](/day-to-day)  
-  &#x20; See the tasks I perform during a standard workday.
-
-<!-- ![HireDale Footer Banner](/assets/images/hiredale-footer-banner.png) -->
-
 ## **ABOUT MY WORK**
 ---
 Explore sample projects, each built around its own ecosystem, documentation, and purpose.
@@ -61,3 +41,21 @@ Explore sample projects, each built around its own ecosystem, documentation, and
 [![Daley Fix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
 
 ![Daley Chores Banner](/assets/images/hiredale-daleychores-banner.png)
+
+## **ABOUT ME**
+---
+A more detailed look at my previous work experience and what I can bring to the team.
+
+- [**LinkedIn Profile**](https://www.linkedin.com/in/dalealbertgaddi/)  
+  &#x20; Reach out for professional inquiries, career opportunities, or questions about my work.
+<!--  
+- [**Why Hire Dale**](/why-hire-me)  
+  &#x20; Understand my method when creating end‑user documentation.
+  
+
+- [**Work History**](/work-history)  
+  &#x20; Read about my work history and specialization.
+
+
+- [**Work Responsibilities**](/day-to-day)  
+  &#x20; See the tasks I perform during a standard workday. -->
